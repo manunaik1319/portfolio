@@ -16,11 +16,11 @@ const metaRows = [
   { label: "Focus", value: "Full-Stack", sub: "Engineering" },
 ];
 
-const lineVariants: Variants = {
+const lineVariants = {
   hidden: { scaleX: 0 },
   visible: (i: number) => ({
     scaleX: 1,
-    transition: { duration: 0.5, delay: i * 0.12, ease: "easeOut" },
+    transition: { duration: 0.5, delay: i * 0.12, ease: [0.25, 0.46, 0.45, 0.94] as any },
   }),
 };
 
@@ -98,7 +98,7 @@ export const About = () => {
                 {/* animated underline */}
                 <motion.div
                   custom={i}
-                  variants={lineVariants}
+                  variants={lineVariants as any}
                   style={{ originX: 0 }}
                   className="absolute bottom-0 left-0 right-0 h-[1px] bg-border/50"
                 />
@@ -149,7 +149,11 @@ export const About = () => {
               transition={{ duration: 0.6, delay: 0.2 }}
               whileHover={{ scale: 1.02 }}
             >
-              <Button variant="primary" className="rounded-full px-8 uppercase tracking-widest text-xs font-bold">
+              <Button 
+                href="/Bhukya_Manohar_ATS_Resume.pdf" 
+                download="Bhukya_Manohar_ATS_Resume.pdf"
+                className="rounded-full px-8 uppercase tracking-widest text-xs font-bold"
+              >
                 Download Resume
               </Button>
             </motion.div>

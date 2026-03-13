@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
+import NextImage from "next/image";
 
 const articles = [
   {
@@ -9,18 +10,21 @@ const articles = [
     title: "The Future of AI Tools Integration",
     date: "March 2024",
     readTime: "5 min read",
+    image: "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&q=80&w=800",
   },
   {
     category: "Web Development",
     title: "Optimizing Performance in Next.js 14",
     date: "February 2024",
     readTime: "7 min read",
+    image: "https://images.unsplash.com/photo-1633356122544-f134324a6cee?auto=format&fit=crop&q=80&w=800",
   },
   {
     category: "Design Thinking",
     title: "Why Developer Experience Matters",
     date: "December 2023",
     readTime: "4 min read",
+    image: "https://images.unsplash.com/photo-1586717791821-3f44a563cc4c?auto=format&fit=crop&q=80&w=800",
   },
 ];
 
@@ -49,8 +53,13 @@ export const Insights = () => {
               transition={{ duration: 0.5, delay: index * 0.1 }}
               className="group flex flex-col h-full"
             >
-              <div className="w-full aspect-video bg-section-bg rounded-xl mb-6 border border-border/50 flex items-center justify-center overflow-hidden">
-                 <span className="text-foreground/30 font-bold uppercase tracking-widest text-xs">Article Image</span>
+              <div className="w-full aspect-video bg-section-bg rounded-xl mb-6 border border-border/50 flex items-center justify-center overflow-hidden relative">
+                 <NextImage 
+                   src={article.image} 
+                   alt={article.title}
+                   fill
+                   className="object-cover transition-transform duration-500 group-hover:scale-110"
+                 />
                  <div className="absolute inset-0 bg-accent/0 group-hover:bg-accent/10 transition-colors duration-500" />
               </div>
               

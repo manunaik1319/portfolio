@@ -11,6 +11,7 @@ interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
   className?: string;
   target?: string;
   rel?: string;
+  download?: string | boolean;
 }
 
 export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
@@ -34,7 +35,7 @@ export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
 
     if (href) {
       return (
-        <a href={href} className={classes} target={props.target} rel={props.rel}>
+        <a href={href} className={classes} target={props.target} rel={props.rel} download={props.download}>
           {children}
         </a>
       );

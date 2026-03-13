@@ -43,8 +43,8 @@ export const Experience = () => {
           >
              <div className="absolute inset-0 bg-gradient-to-tr from-accent/20 to-transparent mix-blend-overlay z-10" />
              <NextImage 
-               src="/experience-shot.jpg" 
-               alt="Workspace / Action Shot" 
+               src="/graphics/agnito-poster.jpg" 
+               alt="Agnito Poster" 
                fill 
                className="object-cover transition-transform duration-700 group-hover:scale-105"
              />

@@ -150,7 +150,7 @@ export const Skills = () => {
             <motion.span
               key={skill}
               custom={i}
-              variants={chipVariants}
+              variants={chipVariants as any}
               whileHover={{ scale: 1.08, y: -2 }}
               whileTap={{ scale: 0.95 }}
               className="text-xs sm:text-sm font-bold uppercase tracking-wider px-4 py-2 rounded-full border border-border text-foreground/70 bg-background hover:border-accent hover:text-accent hover:bg-accent/5 transition-colors duration-250 cursor-default"
@@ -166,7 +166,7 @@ export const Skills = () => {
             <motion.div
               key={category.title}
               custom={i}
-              variants={cardVariants}
+              variants={cardVariants as any}
               initial="hidden"
               whileInView="visible"
               viewport={{ once: true, margin: "-50px" }}
