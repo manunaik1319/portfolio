@@ -1,0 +1,56 @@
+﻿
+> portofilio@0.1.0 build
+> next build
+
+Γû▓ Next.js 16.1.6 (Turbopack)
+
+  Creating an optimized production build ...
+Γ£ô Compiled successfully in 3.7s
+  Running TypeScript ...
+node.exe : Failed to compile.
+At line:1 char:1
++ & "C:\Program Files\nodejs/node.exe" 
+"C:\Program Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : 
+NotSpecifie    d: (Failed to 
+compile.:String) [], Re    moteException
+    + FullyQualifiedErrorId : 
+NativeComma    ndError
+ 
+
+./src/components/ProjectCard.tsx:77:15
+Type error: Type '{ children: (string | 
+Element)[]; variant: "outline"; size: 
+"sm"; href: string; className: string; 
+target: string; rel: string; }' is not 
+assignable to type 'IntrinsicAttributes 
+& ButtonProps & 
+RefAttributes<HTMLButtonElement>'.
+  Property 'target' does not exist on 
+type 'IntrinsicAttributes & ButtonProps 
+& RefAttributes<HTMLButtonElement>'.
+
+[0m [90m 75 |[39m               
+href[33m=[39m{githubUrl}
+ [90m 76 |[39m               
+className[33m=[39m[32m"flex 
+items-center gap-2 group/btn"[39m
+[31m[1m>[22m[39m[90m 77 |[39m     
+          
+target[33m=[39m[32m"_blank"[39m
+ [90m    |[39m               
+[31m[1m^[22m[39m
+ [90m 78 |[39m               
+rel[33m=[39m[32m"noopener 
+noreferrer"[39m
+ [90m 79 |[39m             [33m>[39m
+ [90m 80 |[39m               
+[33m<[39m[33mGithub[39m 
+size[33m=[39m{[35m16[39m} className
+[33m=[39m[32m"group-hover/btn:text-acc
+ent"[39m [33m/[39m[33m>[39m 
+[33mSource[39m[0m
+Next.js build worker exited with code: 
+1 and signal: null
